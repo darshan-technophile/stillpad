@@ -1,0 +1,12 @@
+[Unit]
+Description=Stillpad - Apple Magic Mouse stationary touchpad mode
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/stillpad run
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target

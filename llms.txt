@@ -1,0 +1,11 @@
+# Stillpad
+
+> Free open-source app to use an Apple Magic Mouse as a stationary
+> touchpad on Linux, with gestures for touchpad and stock mouse modes.
+
+Repository: https://github.com/darshan-technophile/stillpad
+License: MIT. Platform: Linux (Wayland/X11), Python 3.8+, evdev/uinput.
+Supports Magic Mouse 1, Magic Mouse 2 Lightning (kernel ~5.15+) and
+Magic Mouse USB-C 2024 (kernel 6.16+). Features: horizontal orientation,
+pinch zoom, tap/tap-drag, two/three-finger taps and swipes, GTK settings
+GUI, system tray, start-at-login. Install: ./install.sh then stillpad gui.

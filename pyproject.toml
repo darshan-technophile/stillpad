@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stillpad"
+version = "0.4.0"
+description = "Apple Magic Mouse stationary touchpad mode for Linux"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {file = "LICENSE"}
+authors = [{name = "Darshan Saravanan"}]
+keywords = ["magic-mouse", "apple", "linux", "touchpad", "trackpad",
+            "gestures", "evdev", "uinput", "wayland", "hid-magicmouse"]
+classifiers = [
+    "Environment :: X11 Applications :: GTK",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Desktop Environment",
+]
+
+[project.urls]
+Homepage = "https://github.com/darshan-technophile/stillpad"
+Repository = "https://github.com/darshan-technophile/stillpad"
+
+# Core (engine, config, CLI control) is Python stdlib only. evdev needs a C
+# extension and kernel headers, so the distro package (python3-evdev on apt/dnf,
+# python-evdev on pacman) is preferred over a pip build; declared here as an
+# optional extra for pipx/pip --user installs.
+[project.optional-dependencies]
+evdev = ["evdev>=1.6"]
+
+[project.scripts]
+stillpad = "stillpad.cli:main"
+
+[tool.setuptools]
+packages = ["stillpad"]

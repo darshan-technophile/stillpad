@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Stillpad
+Comment=Magic Mouse touchpad mode settings
+Exec=__LAUNCHER__ gui
+Icon=stillpad
+StartupWMClass=stillpad
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=magic mouse;touchpad;gestures;
